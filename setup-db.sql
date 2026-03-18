@@ -1,0 +1,3 @@
+CREATE USER manghuo WITH PASSWORD 'manghuo123';
+CREATE DATABASE manghuo OWNER manghuo;
+GRANT ALL PRIVILEGES ON DATABASE manghuo TO manghuo;

@@ -1,0 +1,27 @@
+{
+  "name": "manghuo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "db:push": "pnpm --filter @manghuo/database db:push",
+    "db:generate": "pnpm --filter @manghuo/database db:generate",
+    "db:studio": "pnpm --filter @manghuo/database db:studio"
+  },
+  "devDependencies": {
+    "turbo": "^2.8.16"
+  },
+  "packageManager": "pnpm@10.32.1",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@prisma/client",
+      "@prisma/engines",
+      "esbuild",
+      "prisma",
+      "sharp",
+      "unrs-resolver"
+    ]
+  }
+}
